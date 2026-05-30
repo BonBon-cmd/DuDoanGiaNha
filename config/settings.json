@@ -1,0 +1,23 @@
+{
+  "endpoint": "https://gateway.chotot.com/v1/public/ad-listing",
+  "query": {
+    "cg": "1000",
+    "st": "s,k",
+    "limit": 50,
+    "max_pages": 10
+  },
+  "major_cities": [
+    "ho chi minh",
+    "ha noi",
+    "da nang",
+    "hai phong",
+    "can tho"
+  ],
+  "poll_interval_seconds": 60,
+  "request_timeout_seconds": 20,
+  "max_retries": 3,
+  "backoff_seconds": 2.0,
+  "raw_output": "data/raw/chotot_ads.jsonl",
+  "processed_output": "data/processed/housing_dataset.csv",
+  "model_output": "models/house_price_model.joblib"
+}
